@@ -1,0 +1,320 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Utility Classes */
+.bg-gradient-to-br {
+  background: linear-gradient(to right bottom, var(--tw-gradient-stops));
+}
+
+.from-blue-50 {
+  --tw-gradient-stops: rgba(240, 249, 255, 1) var(--tw-gradient-start), var(--tw-gradient-end);
+}
+
+.to-indigo-100 {
+  --tw-gradient-end: rgba(224, 231, 255, 1);
+}
+
+.from-purple-50 {
+  --tw-gradient-stops: rgba(250, 245, 255, 1) var(--tw-gradient-start), var(--tw-gradient-end);
+}
+
+.to-pink-100 {
+  --tw-gradient-end: rgba(252, 231, 243, 1);
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.p-8 {
+  padding: 2rem;
+}
+
+.py-12 {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.space-y-8 > * + * {
+  margin-top: 2rem;
+}
+
+.space-y-6 > * + * {
+  margin-top: 1.5rem;
+}
+
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+.rounded-2xl {
+  border-radius: 1rem;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.bg-white {
+  background-color: white;
+}
+
+.bg-red-50 {
+  background-color: rgba(254, 242, 242, 1);
+}
+
+.bg-green-50 {
+  background-color: rgba(240, 253, 250, 1);
+}
+
+.bg-blue-50 {
+  background-color: rgba(240, 249, 255, 1);
+}
+
+.bg-yellow-100 {
+  background-color: rgba(254, 243, 192, 1);
+}
+
+.border {
+  border-width: 1px;
+}
+
+.border-l-4 {
+  border-left-width: 4px;
+}
+
+.border-gray-300 {
+  border-color: rgba(209, 213, 219, 1);
+}
+
+.border-red-200 {
+  border-color: rgba(254, 202, 202, 1);
+}
+
+.border-green-200 {
+  border-color: rgba(187, 247, 208, 1);
+}
+
+.border-blue-500 {
+  border-color: rgba(59, 130, 246, 1);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-white {
+  color: white;
+}
+
+.text-gray-900 {
+  color: rgba(17, 24, 39, 1);
+}
+
+.text-gray-700 {
+  color: rgba(55, 65, 81, 1);
+}
+
+.text-gray-600 {
+  color: rgba(75, 85, 99, 1);
+}
+
+.text-red-800 {
+  color: rgba(153, 27, 27, 1);
+}
+
+.text-red-600 {
+  color: rgba(220, 38, 38, 1);
+}
+
+.text-green-800 {
+  color: rgba(6, 78, 59, 1);
+}
+
+.text-green-700 {
+  color: rgba(4, 120, 87, 1);
+}
+
+.text-blue-900 {
+  color: rgba(30, 58, 138, 1);
+}
+
+.text-blue-800 {
+  color: rgba(30, 64, 175, 1);
+}
+
+.text-blue-700 {
+  color: rgba(29, 78, 216, 1);
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.ml-2 {
+  margin-left: 0.5rem;
+}
+
+.ml-3 {
+  margin-left: 0.75rem;
+}
+
+.mr-3 {
+  margin-right: 0.75rem;
+}
+
+.focus-visible:outline-none {
+  outline: none;
+}
+
+input:focus {
+  outline: none;
+  border-color: transparent;
+  ring: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  transform: scale(1.02);
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.opacity-25 {
+  opacity: 0.25;
+}
+
+.opacity-75 {
+  opacity: 0.75;
+}
+
+.opacity-50 {
+  opacity: 0.5;
+}
+
+.transition {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.list-decimal {
+  list-style-type: decimal;
+}
+
+.list-inside {
+  list-style-position: inside;
+}
